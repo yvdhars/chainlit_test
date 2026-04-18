@@ -1,2 +1,2 @@
 # chainlit_test
-creating agents ai using the chainlit
+creating ai agents using the chainlit
