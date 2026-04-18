@@ -1,0 +1,6 @@
+chainlit
+langgraph
+langchain
+openai
+asyncpg
+psycopg[binary]
